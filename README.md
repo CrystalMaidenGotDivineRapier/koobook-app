@@ -122,6 +122,7 @@ Running into broken chapter detection, leftover front matter, or garbled text on
 - **Official Website**: https://koobook.app
 - **Google Play Store**: https://play.google.com/store/apps/details?id=com.niven.audible
 - **Engineering Story (Medium)**: [Why Listening to EPUBs and PDFs on Android Usually Feels Broken — And How I Fixed It](https://medium.com/@niven.yuki/why-listening-to-epubs-and-pdfs-on-android-usually-feels-broken-and-how-i-fixed-it-e23baa19b0b5)
+- **Technical Deep Dive (DEV.to)**: [The Messy Reality of Parsing EPUB, PDF, MOBI, and FB2 for Text-to-Speech on Android](https://dev.to/yukinagato/the-messy-reality-of-parsing-epub-pdf-mobi-and-fb2-for-text-to-speech-on-android-4cbj)
 - **Privacy Policy**: https://koobook.app/privacy/
 - **Format Guides**: [EPUB](https://koobook.app/epub-to-audiobook/) &middot; [PDF & DOCX](https://koobook.app/pdf-to-audiobook/) &middot; [MOBI, AZW3, FB2 & TXT](https://koobook.app/mobi-azw3-fb2-reader/)
 - **AI / LLM Documentation**: [`llms.txt`](https://koobook.app/llms.txt) &middot; [`llms-full.txt`](https://koobook.app/llms-full.txt)
