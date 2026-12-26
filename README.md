@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.niven.audible"><img src="https://img.shields.io/badge/Google%20Play-Download%20Koobook-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Download Koobook on Google Play" /></a>
   <a href="https://koobook.app"><img src="https://img.shields.io/badge/Website-koobook.app-F47D31?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Koobook Official Website" /></a>
+  <a href="https://www.producthunt.com/products/koobook"><img src="https://img.shields.io/badge/Product%20Hunt-Koobook-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Koobook on Product Hunt" /></a>
   <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/UI%20Languages-16-281414?style=for-the-badge" alt="16 UI Languages" />
 </p>
@@ -121,8 +122,10 @@ Running into broken chapter detection, leftover front matter, or garbled text on
 
 - **Official Website**: https://koobook.app
 - **Google Play Store**: https://play.google.com/store/apps/details?id=com.niven.audible
+- **Product Hunt**: https://www.producthunt.com/products/koobook
 - **Engineering Story (Medium)**: [Why Listening to EPUBs and PDFs on Android Usually Feels Broken — And How I Fixed It](https://medium.com/@niven.yuki/why-listening-to-epubs-and-pdfs-on-android-usually-feels-broken-and-how-i-fixed-it-e23baa19b0b5)
 - **Technical Deep Dive (DEV.to)**: [The Messy Reality of Parsing EPUB, PDF, MOBI, and FB2 for Text-to-Speech on Android](https://dev.to/yukinagato/the-messy-reality-of-parsing-epub-pdf-mobi-and-fb2-for-text-to-speech-on-android-4cbj)
 - **Privacy Policy**: https://koobook.app/privacy/
 - **Format Guides**: [EPUB](https://koobook.app/epub-to-audiobook/) &middot; [PDF & DOCX](https://koobook.app/pdf-to-audiobook/) &middot; [MOBI, AZW3, FB2 & TXT](https://koobook.app/mobi-azw3-fb2-reader/)
+- **Audiobook & TTS Guides**: [All Guides](https://koobook.app/guides/) &middot; [Neural TTS Voices](https://koobook.app/neural-tts-ebook-reader/) &middot; [Listen While Driving](https://koobook.app/listen-to-ebooks-while-driving/) &middot; [Foldable & Tablet Mode](https://koobook.app/foldable-tablet-audiobook-reader/) &middot; [No-Subscription Audiobooks](https://koobook.app/audiobook-without-subscription/) &middot; [Calibre & Kindle Library](https://koobook.app/calibre-kindle-library-to-audiobook/) &middot; [Free Public-Domain Audiobooks](https://koobook.app/free-public-domain-audiobooks/)
 - **AI / LLM Documentation**: [`llms.txt`](https://koobook.app/llms.txt) &middot; [`llms-full.txt`](https://koobook.app/llms-full.txt)
